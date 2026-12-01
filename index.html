@@ -1,0 +1,498 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Foodie - Order delicious food from your favourite restaurants.">
+    <title>Foodie | Food Delivery</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#" class="logo">Bite<span>& Bloom.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#restaurants">Restaurants</a></li>
+                <li><a href="#menu">Our Menu</a></li>
+                <li><a href="#offers">Offers</a></li>
+            </ul>
+
+            <a href="#menu" class="nav-btn">Order Now</a>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="container hero-content">
+
+                <div class="hero-text">
+                    <span class="tagline">GOOD FOOD. GOOD MOOD. GOOD DAYS.</span>
+
+                    <h1>
+                        Delicious food,<br>
+                        <span>delivered to you.</span>
+                    </h1>
+
+                    <p>
+                        Order from your favourite restaurants and
+                        enjoy delicious meals delivered fresh,
+                        fast, and hot. Discover the best food
+                        in your city with Foodie!
+                    </p>
+
+                    <a href="#menu" class="primary-btn">Order Now →</a>
+
+                    <div class="hero-info">
+                        <div>
+                            <strong>30 min</strong>
+                            <small>Fast Delivery</small>
+                        </div>
+
+                        <div>
+                            <strong>4.9 ★</strong>
+                            <small>Customer Rating</small>
+                        </div>
+
+                        <div>
+                            <strong>100+</strong>
+                            <small>Restaurants</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1547592180-85f173990554?w=900"
+                        alt="A delicious fresh meal served in a bowl">
+                    <div class="floating-card">
+                        <span>🔥</span>
+                        <div>
+                            <strong>Fresh & Tasty</strong>
+                            <small>Made with love</small>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Search Section -->
+        <section class="search-section container" id="search">
+            <form class="search-form" action="#restaurants" method="get">
+
+                <div class="search-field">
+                    <label for="location">Your Location</label>
+                    <input
+                        type="text"
+                        id="location"
+                        name="location"
+                        placeholder="Enter your location"
+                        required>
+                </div>
+
+                <div class="search-field">
+                    <label for="food-category">Food Category</label>
+                    <select id="food-category" name="category">
+                        <option value="">All Categories</option>
+                        <option>Pizza</option>
+                        <option>Burgers</option>
+                        <option>Indian</option>
+                        <option>Chinese</option>
+                        <option>Desserts</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="search-btn">Search Food</button>
+
+            </form>
+        </section>
+
+
+        <!-- Categories Section -->
+        <section class="categories section-padding" id="categories">
+            <div class="container">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="sub-heading">EXPLORE FOOD</span>
+                        <h2>Browse by Category</h2>
+                    </div>
+                    <a href="#menu" class="view-all">View All →</a>
+                </div>
+
+                <div class="category-grid">
+
+                    <a href="#pizza" class="category-card">
+                        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=300" alt="Pizza">
+                        <h3>Pizza</h3>
+                        <p>12 Items</p>
+                    </a>
+
+                    <a href="#burger" class="category-card">
+                        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=300" alt="Burger">
+                        <h3>Burgers</h3>
+                        <p>10 Items</p>
+                    </a>
+
+                    <a href="#sushi" class="category-card">
+                        <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=300" alt="Sushi">
+                        <h3>Sushi</h3>
+                        <p>8 Items</p>
+                    </a>
+
+                    <a href="#indian" class="category-card">
+                        <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=300" alt="Indian food">
+                        <h3>Indian</h3>
+                        <p>15 Items</p>
+                    </a>
+
+                    <a href="#chinese" class="category-card">
+                        <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=300" alt="Chinese food">
+                        <h3>Chinese</h3>
+                        <p>9 Items</p>
+                    </a>
+
+                    <a href="#dessert" class="category-card">
+                        <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=300" alt="Dessert">
+                        <h3>Desserts</h3>
+                        <p>11 Items</p>
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Featured Restaurants -->
+        <section class="restaurants section-padding" id="restaurants">
+            <div class="container">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="sub-heading">TOP PLACES</span>
+                        <h2>Featured Restaurants</h2>
+                    </div>
+                    <a href="#menu" class="view-all">View All →</a>
+                </div>
+
+                <div class="restaurant-grid">
+
+                    <article class="restaurant-card">
+                        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600" alt="Pizza Palace restaurant food">
+
+                        <div class="restaurant-info">
+                            <div class="card-title">
+                                <h3>Pizza Palace</h3>
+                                <span class="rating">★ 4.8</span>
+                            </div>
+                            <p>Italian, Pizza</p>
+                            <div class="card-bottom">
+                                <span>🕒 25-30 min</span>
+                                <span>₹199 onwards</span>
+                            </div>
+                        </div>
+                    </article>
+
+
+                    <article class="restaurant-card">
+                        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=600" alt="Burger Hub restaurant food">
+
+                        <div class="restaurant-info">
+                            <div class="card-title">
+                                <h3>Burger Hub</h3>
+                                <span class="rating">★ 4.6</span>
+                            </div>
+                            <p>Burgers, Fast Food</p>
+                            <div class="card-bottom">
+                                <span>🕒 20-25 min</span>
+                                <span>₹149 onwards</span>
+                            </div>
+                        </div>
+                    </article>
+
+
+                    <article class="restaurant-card">
+                        <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=600" alt="Sushi World restaurant food">
+
+                        <div class="restaurant-info">
+                            <div class="card-title">
+                                <h3>Sushi World</h3>
+                                <span class="rating">★ 4.7</span>
+                            </div>
+                            <p>Japanese, Sushi</p>
+                            <div class="card-bottom">
+                                <span>🕒 30-35 min</span>
+                                <span>₹299 onwards</span>
+                            </div>
+                        </div>
+                    </article>
+
+
+                    <article class="restaurant-card">
+                        <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=600" alt="Spice Route restaurant food">
+
+                        <div class="restaurant-info">
+                            <div class="card-title">
+                                <h3>Spice Route</h3>
+                                <span class="rating">★ 4.9</span>
+                            </div>
+                            <p>Indian, Curry</p>
+                            <div class="card-bottom">
+                                <span>🕒 25-30 min</span>
+                                <span>₹179 onwards</span>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Popular Menu -->
+        <section class="menu-section section-padding" id="menu">
+            <div class="container">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="sub-heading">OUR SPECIALITIES</span>
+                        <h2>Popular Menu Items</h2>
+                    </div>
+                    <a href="#categories" class="view-all">Explore More →</a>
+                </div>
+
+                <div class="menu-grid">
+
+                    <article class="food-card" id="pizza">
+                        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600" alt="Cheese pizza">
+
+                        <div class="food-info">
+                            <span class="food-category">Italian</span>
+                            <h3>Cheese Burst Pizza</h3>
+                            <p>Loaded with mozzarella cheese and fresh toppings.</p>
+
+                            <div class="food-bottom">
+                                <strong>₹249</strong>
+                                <a href="#search" class="add-btn" aria-label="Order Cheese Burst Pizza">+</a>
+                            </div>
+                        </div>
+                    </article>
+
+
+                    <article class="food-card" id="burger">
+                        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600" alt="Classic burger">
+
+                        <div class="food-info">
+                            <span class="food-category">Fast Food</span>
+                            <h3>Classic Veg Burger</h3>
+                            <p>Crispy patty with fresh lettuce and special sauce.</p>
+
+                            <div class="food-bottom">
+                                <strong>₹149</strong>
+                                <a href="#search" class="add-btn" aria-label="Order Classic Veg Burger">+</a>
+                            </div>
+                        </div>
+                    </article>
+
+
+                    <article class="food-card" id="sushi">
+                        <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=600" alt="Japanese sushi">
+
+                        <div class="food-info">
+                            <span class="food-category">Japanese</span>
+                            <h3>Fresh Sushi Platter</h3>
+                            <p>Freshly prepared sushi with delicious fillings.</p>
+
+                            <div class="food-bottom">
+                                <strong>₹399</strong>
+                                <a href="#search" class="add-btn" aria-label="Order Fresh Sushi Platter">+</a>
+                            </div>
+                        </div>
+                    </article>
+
+
+                    <article class="food-card" id="indian">
+                        <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=600" alt="Indian paneer curry">
+
+                        <div class="food-info">
+                            <span class="food-category">Indian</span>
+                            <h3>Paneer Butter Masala</h3>
+                            <p>Rich creamy curry served with authentic spices.</p>
+
+                            <div class="food-bottom">
+                                <strong>₹229</strong>
+                                <a href="#search" class="add-btn" aria-label="Order Paneer Butter Masala">+</a>
+                            </div>
+                        </div>
+                    </article>
+
+
+                    <article class="food-card" id="chinese">
+                        <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=600" alt="Chinese noodles">
+
+                        <div class="food-info">
+                            <span class="food-category">Chinese</span>
+                            <h3>Veg Hakka Noodles</h3>
+                            <p>Delicious noodles tossed with vegetables and sauces.</p>
+
+                            <div class="food-bottom">
+                                <strong>₹179</strong>
+                                <a href="#search" class="add-btn" aria-label="Order Veg Hakka Noodles">+</a>
+                            </div>
+                        </div>
+                    </article>
+
+
+                    <article class="food-card" id="dessert">
+                        <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=600" alt="Chocolate dessert">
+
+                        <div class="food-info">
+                            <span class="food-category">Dessert</span>
+                            <h3>Chocolate Sundae</h3>
+                            <p>Creamy ice cream topped with chocolate and nuts.</p>
+
+                            <div class="food-bottom">
+                                <strong>₹129</strong>
+                                <a href="#search" class="add-btn" aria-label="Order Chocolate Sundae">+</a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Promotional Offers -->
+        <section class="offers section-padding" id="offers">
+            <div class="container">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="sub-heading">SPECIAL DEALS</span>
+                        <h2>Offers Just For You</h2>
+                    </div>
+                </div>
+
+                <div class="offer-grid">
+
+                    <article class="offer-card offer-one">
+                        <span class="offer-icon">🎉</span>
+                        <h3>30% OFF</h3>
+                        <p>Get 30% OFF on your first order!</p>
+                        <a href="#menu">Order Now →</a>
+                    </article>
+
+                    <article class="offer-card offer-two">
+                        <span class="offer-icon">🚚</span>
+                        <h3>FREE DELIVERY</h3>
+                        <p>Free delivery on orders above ₹499.</p>
+                        <a href="#menu">Explore Food →</a>
+                    </article>
+
+                    <article class="offer-card offer-three">
+                        <span class="offer-icon">🍔</span>
+                        <h3>BUY 1 GET 1</h3>
+                        <p>Buy one burger and get another free!</p>
+                        <a href="#burger">Grab Deal →</a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Newsletter Form -->
+        <section class="newsletter">
+            <div class="container newsletter-content">
+                <div>
+                    <span class="sub-heading">STAY UPDATED</span>
+                    <h2>Get delicious offers in your inbox!</h2>
+                    <p>Subscribe to receive special deals and exciting food offers.</p>
+                </div>
+
+                <form action="#" method="get" class="newsletter-form">
+                    <label for="email">Email Address</label>
+                    <div class="newsletter-input">
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email address"
+                            required>
+                        <button type="submit">Subscribe</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container footer-grid">
+
+            <div class="footer-about">
+                <a href="#home" class="logo">Food<span>ie.</span></a>
+                <p>
+                    Making every meal special. Enjoy delicious food
+                    from your favourite restaurants, delivered to
+                    your doorstep.
+                </p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#categories">Categories</a></li>
+                    <li><a href="#restaurants">Restaurants</a></li>
+                    <li><a href="#menu">Our Menu</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Help & Support</h3>
+                <ul>
+                    <li><a href="#footer">Contact Us</a></li>
+                    <li><a href="#footer">FAQs</a></li>
+                    <li><a href="#footer">Privacy Policy</a></li>
+                    <li><a href="#footer">Terms & Conditions</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Contact</h3>
+                <ul>
+                    <li>📍 Gurugram, India</li>
+                    <li>✉ hello@foodie.com</li>
+                    <li>☎ +91 98765 43210</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            <p>© 2026 Foodie. All Rights Reserved. Made with ❤️ for food lovers.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
